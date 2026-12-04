@@ -1,0 +1,9 @@
+services:
+  app:
+    image: aunefyren/poenskelisten@sha256:83e5b7d119e4b5364ab9a129bfc7191f6397668cbedb53ef45c3e1071b3f719e
+    ports:
+      - "8080"
+    volumes:
+      - /app/files
+      - /app/images
+    restart: unless-stopped
